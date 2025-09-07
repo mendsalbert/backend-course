@@ -1,0 +1,8 @@
+This is a test file for testing file upload functionality.
+It contains sample text content that can be used to verify
+file upload, download, and processing features.
+
+File: test-file.txt
+Size: Small
+Purpose: Testing
+Created: Test Suite
